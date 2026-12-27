@@ -1,0 +1,10 @@
+package capabilities;
+import exceptions.InvalidOperationException;
+import exceptions.InsufficientResourceException;
+
+public interface SupplyCarrier {
+    void loadSupplies(int number) throws InsufficientResourceException  , InvalidOperationException;
+    void useSupplies(int number) throws InvalidOperationException , InsufficientResourceException;
+    int getSupplyLevel() ;
+    int getSupplyCapacity();
+}

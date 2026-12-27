@@ -1,0 +1,6 @@
+MEDICAL|I01|Road accident|12.0|4|ASSIGNED|U01|2|1
+FIRE|I02|Warehouse fire|18.0|5|OPEN||500.0|true
+INFRASTRUCTURE|I03|Power outage|10.0|3|OPEN||1200|true
+SEARCH|I04|Missing hikers|20.0|4|RESOLVED|D01|3|12.0
+SECURITY|I05|Armed intruder|8.0|4|ASSIGNED|S01|3|40
+GENERAL|I06|General problem \p with a pipe|5.0|2|OPEN|||
